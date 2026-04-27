@@ -44,20 +44,20 @@ FinSight AI is an AI-powered platform that transforms financial news into struct
 
 
 FinSightAI/
-│── app.py # Streamlit app entry point
-│── requirements.txt
-│
-├── data/
-│ └── test.pdf # Sample newspaper PDF
-│
-├── modules/
-│ ├── ingestor.py # Data ingestion (PDF reading)
-│ ├── processor.py # Text processing
-│ ├── sentiment.py # Sentiment analysis
-│ ├── reasoner.py # AI reasoning (GenAI)
-│ ├── market.py # Market insights logic
-│
-├── test_*.py # Testing scripts
+- │── app.py # Streamlit app entry point
+- │── requirements.txt
+- │
+- ├── data/
+- │ └── test.pdf # Sample newspaper PDF
+- │
+- ├── modules/
+- │ ├── ingestor.py # Data ingestion (PDF reading)
+- │ ├── processor.py # Text processing
+- │ ├── sentiment.py # Sentiment analysis
+- │ ├── reasoner.py # AI reasoning (GenAI)
+- │ ├── market.py # Market insights logic
+- │
+- ├── test_*.py # Testing scripts
 
 
 ---
@@ -105,17 +105,17 @@ data/test.pdf
 ---
 
 ## 🎯 Future Scope
-Real-time news ingestion
-Advanced financial knowledge graph
-Deployment on cloud (AWS/GCP)
-Portfolio-level dashboard UI
+- Real-time news ingestion
+- Advanced financial knowledge graph
+- Deployment on cloud (AWS/GCP)
+- Portfolio-level dashboard UI
 
 📌 Status
 
 🚧 In Development
 
 💡 Key Learning Outcomes
-Applied NLP (NER + sentiment) in financial domain
-Integrated LLM APIs with structured pipelines
-Built modular AI system for real-world use case
-Developed end-to-end AI product with UI
+- Applied NLP (NER + sentiment) in financial domain
+- Integrated LLM APIs with structured pipelines
+- Built modular AI system for real-world use case
+- Developed end-to-end AI product with UI
